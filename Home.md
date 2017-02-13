@@ -5,5 +5,5 @@ It is a fighting game designed around gesture-based controls. It's using the Kin
 ### **Contributors**
 
 Christy Madden: G00214065<br />
-Gary McHugh: G00<br />
+Gary McHugh: G00308668<br />
 Andrej Lavrinoic: G00
